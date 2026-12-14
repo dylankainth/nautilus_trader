@@ -7260,6 +7260,34 @@ dependencies = [
 ]
 
 [[package]]
+name = "nautilus-trading212"
+version = "0.71.0"
+dependencies = [
+ "anyhow",
+ "async-trait",
+ "axum",
+ "base64 0.23.1",
+ "bon",
+ "indexmap 2.14.2",
+ "jiff 0.2.46",
+ "log",
+ "nautilus-common",
+ "nautilus-core",
+ "nautilus-live",
+ "nautilus-model",
+ "nautilus-network",
+ "parking_lot 0.13.0",
+ "rstest",
+ "rust_decimal",
+ "rust_decimal_macros",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.21",
+ "tokio",
+ "tokio-util",
+]
+
+[[package]]
 name = "nautilus-tutorials"
 version = "0.71.0"
 dependencies = [
