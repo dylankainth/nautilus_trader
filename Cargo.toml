@@ -24,6 +24,7 @@ members = [
   "crates/adapters/polymarket",
   "crates/adapters/sandbox",
   "crates/adapters/tardis",
+  "crates/adapters/trading212",
   "crates/analysis",
   "crates/backtest",
   "crates/cli",
